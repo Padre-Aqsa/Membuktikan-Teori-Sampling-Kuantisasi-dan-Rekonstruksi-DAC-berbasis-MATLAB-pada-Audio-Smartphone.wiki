@@ -61,13 +61,17 @@ Speaker kemudian mengubah sinyal listrik menjadi gelombang suara melalui prinsip
 3. Metodologi Penelitian
 Metodologi penelitian ini menggunakan pendekatan simulasi numerik berbasis MATLAB yang bertujuan untuk membuktikan secara matematis dan memvalidasi kesesuaian antara teori sampling, kuantisasi, dan rekonstruksi Digital to Analog Converter (DAC) dengan hasil simulasi pada sistem audio smartphone. Metode ini dipilih karena mampu merepresentasikan model matematis pengolahan sinyal digital secara akurat serta memungkinkan pembandingan langsung antara teori dan hasil simulasi.
 Tahapan penelitian dilakukan secara berurutan sebagai berikut:
+
 	1. Pemodelan sinyal audio analog
 Sinyal audio dimodelkan sebagai sinyal sinusoidal kontinu x(t)dengan frekuensi 1 kHz. Pemodelan ini digunakan sebagai representasi matematis sinyal audio analog ideal yang menjadi acuan pembuktian teori sampling dan rekonstruksi.
+
 	2. Proses sampling berdasarkan Teorema Nyquist
 Sinyal analog kemudian disampling menggunakan frekuensi sampling f_s=44,1kHz sesuai standar audio digital. Pemilihan frekuensi ini dimaksudkan untuk membuktikan secara matematis terpenuhinya syarat Nyquist (f_s≥2f_max), sehingga sinyal hasil sampling tidak mengalami distorsi aliasing.
+
 	3. Rekonstruksi sinyal digital ke analog menggunakan model DAC ideal
 Sinyal hasil sampling direkonstruksi kembali ke domain analog menggunakan metode interpolasi sebagai pendekatan DAC ideal. Tahap ini bertujuan untuk memvalidasi teori rekonstruksi sinyal berbasis fungsi sinc, dengan membandingkan bentuk sinyal hasil rekonstruksi terhadap sinyal analog asli.
-	4, Perhitungan dan analisis error kuantisasi
+
+	4. Perhitungan dan analisis error kuantisasi
 Selisih antara sinyal analog asli dan sinyal hasil rekonstruksi dihitung sebagai error kuantisasi. Analisis ini dilakukan untuk membuktikan secara matematis bahwa error yang dihasilkan berada dalam batas teoritis kuantisasi (∣e_q∣≤Δ/2), sehingga tidak menyebabkan distorsi signifikan pada sinyal audio.
 
 4. Hasil Simulasi
